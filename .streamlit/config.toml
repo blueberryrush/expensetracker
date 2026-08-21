@@ -1,0 +1,45 @@
+# Holy Expenses — clean professional light theme
+[theme]
+base = "light"
+primaryColor = "#0F766E"
+backgroundColor = "#EEF2F6"
+secondaryBackgroundColor = "#FFFFFF"
+codeBackgroundColor = "#E8EEF4"
+textColor = "#1E293B"
+linkColor = "#0F766E"
+borderColor = "#CBD5E1"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "8px"
+buttonRadius = "8px"
+font = "'Source Sans 3':https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&display=swap"
+codeFont = "'IBM Plex Mono':https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap"
+codeFontSize = "0.875rem"
+codeTextColor = "#1E293B"
+baseFontSize = 15
+baseFontWeight = 400
+headingFontSizes = ["2rem", "1.5rem", "1.25rem", "1.1rem", "1rem", "0.9rem"]
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+linkUnderline = false
+chartCategoricalColors = ["#0F766E", "#0369A1", "#B45309", "#BE123C", "#4F46E5", "#15803D", "#64748B"]
+
+blueColor = "#0369A1"
+greenColor = "#15803D"
+redColor = "#BE123C"
+yellowColor = "#CA8A04"
+orangeColor = "#C2410C"
+violetColor = "#4F46E5"
+grayColor = "#64748B"
+
+dataframeBorderColor = "#CBD5E1"
+dataframeHeaderBackgroundColor = "#E2E8F0"
+
+[theme.sidebar]
+backgroundColor = "#E2E8F0"
+secondaryBackgroundColor = "#FFFFFF"
+codeBackgroundColor = "#EEF2F6"
+textColor = "#1E293B"
+borderColor = "#CBD5E1"
+primaryColor = "#0F766E"
+dataframeHeaderBackgroundColor = "#E2E8F0"
+dataframeBorderColor = "#CBD5E1"

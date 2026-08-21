@@ -113,7 +113,7 @@ expenses = get_all_expenses()
 category_totals = build_category_totals(expenses)
 
 while True:
-    print("====EXPENSE TRACKER====")
+    print("====HOLY EXPENSES====")
     print()
     print("1. Add Expense")
     print("2. View Expense")
